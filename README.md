@@ -13,14 +13,13 @@ To train the Decision HiFormer model on the D4RL dataset, run the following comm
 ### Code 
 
 [//]: # (The Decision HiFormer code is in the `gym/models/`.)
-Coming soon.
+See `gym/models/decision_poolformer_cnn.py" for the implementation of Decision HiFormer.
+The code is based on the Decision ConvFormer and Decision Transformer codebase.
 
 
 ## Ackownledgements
 Our Decision HiFormer code is based on [Decision Transformer](https://github.com/kzl/decision-transformer) and 
 [Decision ConvFormer](https://github.com/beanie00/Decision-ConvFormer).
-
-## Limitations
 
 
 
